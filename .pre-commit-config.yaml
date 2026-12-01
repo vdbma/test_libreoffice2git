@@ -1,0 +1,16 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-merge-conflict
+      - id: check-yaml
+      - id: trailing-whitespace
+        files: \.sh$
+  - repo: https://github.com/vdbma/libreoffice2git
+    rev: 1cdc4af3f877588685523bbbfade4901b44f571a
+    hooks:
+      - id: libreoffice2git
+        files: \.odt$
+
+
+  
