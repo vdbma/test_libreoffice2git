@@ -10,4 +10,5 @@ repos:
     rev: 6275ed383190c003632a2adb6439786315dac3ce
     hooks:
       - id: odt2xml
+        verbose: true
         python: python3.15
