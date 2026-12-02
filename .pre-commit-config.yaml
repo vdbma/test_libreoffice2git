@@ -7,7 +7,7 @@ repos:
       - id: trailing-whitespace
         files: \.sh$
   - repo: https://github.com/vdbma/odt2xml
-    rev: 67eb7e752d438419c68b73890ffc01b20028336e
+    rev: 65ef93604e12807d9f8cc7a70b844a20c94bf92f
     hooks:
       - id: odt2xml
         python: python3.15
