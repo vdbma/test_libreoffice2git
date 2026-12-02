@@ -50,7 +50,7 @@
       <style:text-properties fo:text-transform="uppercase" fo:font-size="18pt" style:text-underline-style="solid" style:text-underline-width="bold" style:text-underline-color="font-color" fo:font-weight="bold" style:font-size-asian="18pt" style:font-weight-asian="bold" style:font-size-complex="18pt" style:font-weight-complex="bold" style:text-overline-style="solid" style:text-overline-width="bold" style:text-overline-color="font-color"/>
     </style:style>
     <style:style style:name="Graphics" style:family="graphic">
-      <style:graphic-properties text:anchor-type="paragraph" svg:x="0cm" svg:y="0cm" style:wrap="dynamic" style:number-wrapped-paragraphs="no-limit" style:wrap-contour="false" style:vertical-pos="top" style:vertical-rel="paragraph" style:horizontal-pos="center" style:horizontal-rel="paragraph" fo:background-color="transparent" draw:fill="none"/>
+      <style:graphic-properties text:anchor-type="paragraph" svg:x="0cm" svg:y="0cm" style:wrap="dynamic" style:number-wrapped-paragraphs="no-limit" style:wrap-contour="false" style:vertical-pos="top" style:vertical-rel="paragraph" style:horizontal-pos="center" style:horizontal-rel="paragraph" fo:background-color="transparent" draw:fill="none" draw:fill-color="#729fcf"/>
     </style:style>
     <text:outline-style style:name="Outline">
       <text:outline-level-style text:level="1" loext:num-list-format="%1%" style:num-format="">
