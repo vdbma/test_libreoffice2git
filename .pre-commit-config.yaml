@@ -6,10 +6,11 @@ repos:
       - id: check-yaml
       - id: trailing-whitespace
         files: \.sh$
-  - repo: https://github.com/vdbma/libreoffice2git
-    rev: 1cdc4af3f877588685523bbbfade4901b44f571a
+  - repo: https://github.com/vdbma/odt2xml
+    rev: b41767dc21aa597f5b6075108b2071b51e92c98c
     hooks:
-      - id: libreoffice2git
+      - id: odt2xml
+        args: [-xf]
         files: \.odt$
 
 
