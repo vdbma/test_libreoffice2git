@@ -16,6 +16,9 @@
     <style:style style:name="P2" style:family="paragraph" style:parent-style-name="Text_20_body">
       <style:text-properties officeooo:rsid="0008f681" officeooo:paragraph-rsid="0008f681"/>
     </style:style>
+    <style:style style:name="P3" style:family="paragraph" style:parent-style-name="Text_20_body">
+      <style:text-properties officeooo:rsid="0009fd2b" officeooo:paragraph-rsid="0009fd2b"/>
+    </style:style>
     <style:style style:name="T1" style:family="text">
       <style:text-properties fo:font-weight="bold" style:font-weight-asian="bold" style:font-weight-complex="bold"/>
     </style:style>
@@ -47,6 +50,8 @@
       <text:p text:style-name="Text_20_body"/>
       <text:p text:style-name="Text_20_body"/>
       <text:p text:style-name="P2">Some text</text:p>
+      <text:p text:style-name="P2"/>
+      <text:p text:style-name="P3">this is now untracked but modified</text:p>
     </office:text>
   </office:body>
 </office:document-content>
